@@ -1,0 +1,1 @@
+# awesome-self-hosted-alternatives
