@@ -23,6 +23,7 @@ This list is grouped by the hosted product named in the directory, not by what t
   - [Google Keep](#google-keep)
   - [HackMD](#hackmd)
   - [Instapaper](#instapaper)
+  - [Mem](#mem)
   - [Notion](#notion)
   - [Obsidian](#obsidian)
   - [OneNote](#onenote)
@@ -178,7 +179,7 @@ This list is grouped by the hosted product named in the directory, not by what t
 
 ### [Confluence](https://selfhostedalternatives.org/alternatives/confluence/?ref=github)
 
-- [BookStack](https://selfhostedalternatives.org/tool/bookstack/?ref=github): BookStack is a wiki organized as shelves, books, chapters, and pages, with an editor and permissions. License not listed here yet. [Source](https://codeberg.org/bookstack/bookstack)
+- [BookStack](https://selfhostedalternatives.org/tool/bookstack/?ref=github): BookStack is a wiki organized as shelves, books, chapters, and pages, with an editor and permissions. Free to use and change. License name: MIT. [Source](https://codeberg.org/bookstack/bookstack)
 - [Docmost](https://selfhostedalternatives.org/tool/docmost/?ref=github): Docmost is a team wiki and document editor you host yourself, with spaces, permissions, and real-time editing. Free to use and change. License name: AGPL-3.0. [Source](https://github.com/docmost/docmost)
 - [Wiki.js](https://selfhostedalternatives.org/tool/wiki-js/?ref=github): Wiki.js is a wiki with a visual editor, markdown, and access control, backed by a database you choose. Free to use and change. License name: AGPL-3.0. [Source](https://github.com/requarks/wiki)
 - [XWiki](https://selfhostedalternatives.org/tool/xwiki/?ref=github): XWiki is a wiki for pages, permissions, and structured knowledge on a server you run. Free to use and change. License name: LGPL-2.1. [Source](https://github.com/xwiki/xwiki-platform)
@@ -207,6 +208,15 @@ This list is grouped by the hosted product named in the directory, not by what t
 ### [Instapaper](https://selfhostedalternatives.org/alternatives/instapaper/?ref=github)
 
 - [Wallabag](https://selfhostedalternatives.org/tool/wallabag/?ref=github): Wallabag is a read-it-later server that fetches articles for offline reading and strips the page down to the text. Free to use and change. License name: MIT. [Source](https://github.com/wallabag/wallabag)
+
+### [Mem](https://selfhostedalternatives.org/alternatives/mem/?ref=github)
+
+- [Blinko](https://selfhostedalternatives.org/tool/blinko/?ref=github): Blinko is a self-hosted space for quick notes and a card-style feed, with AI features you can point at your own services. Free to use and change. License name: GPL-3.0. [Source](https://github.com/blinkospace/blinko)
+- [Joplin](https://selfhostedalternatives.org/tool/joplin/?ref=github): A notebook app with markdown editing, web clipping, and end-to-end encrypted sync through Joplin Server or a sync target you already have. Free, with paid business features (open-core). [Source](https://github.com/laurent22/joplin)
+- [Khoj](https://selfhostedalternatives.org/tool/khoj/?ref=github): Khoj is a personal research assistant that searches your notes and the web, with a self-hosted server. Free to use and change. License name: AGPL-3.0. [Source](https://github.com/khoj-ai/khoj)
+- [Memos](https://selfhostedalternatives.org/tool/memos/?ref=github): Memos is a short-form memo server for quick notes, tags, and a simple social-style timeline if you share it. Free to use and change. License name: MIT. [Source](https://github.com/usememos/memos)
+- [SiYuan](https://selfhostedalternatives.org/tool/siyuan/?ref=github): SiYuan is a block-based personal knowledge base with backlinks and local files, plus a Docker build for the server. Free to use and change. License name: AGPL-3.0. [Source](https://github.com/siyuan-note/siyuan)
+- [TriliumNext Notes](https://selfhostedalternatives.org/tool/trilium/?ref=github): TriliumNext Notes is a hierarchical note system with rich text, scripts, and a self-hosted sync server, continued by the TriliumNext community. Free to use and change. License name: AGPL-3.0. [Source](https://github.com/TriliumNext/Trilium)
 
 ### [Notion](https://selfhostedalternatives.org/alternatives/notion/?ref=github)
 
@@ -425,7 +435,7 @@ This list is grouped by the hosted product named in the directory, not by what t
 
 ### [Audible](https://selfhostedalternatives.org/alternatives/audible/?ref=github)
 
-- [Audiobookshelf](https://selfhostedalternatives.org/tool/audiobookshelf/?ref=github): Audiobookshelf is a server for audiobooks and podcasts you have the files for, with progress sync and mobile apps. Free to use and change. License name: GPL-3.0. [Source](https://github.com/advplyr/audiobookshelf)
+- [Audiobookshelf](https://selfhostedalternatives.org/tool/audiobookshelf/?ref=github): Audiobookshelf is a server for audiobooks and podcasts you have the files for, with progress sync and mobile apps. Free to use and change. License name: GPL-3.0. [Source](https://github.com/audiobookshelf/audiobookshelf)
 
 ### [Emby](https://selfhostedalternatives.org/alternatives/emby/?ref=github)
 
@@ -612,7 +622,7 @@ This list is grouped by the hosted product named in the directory, not by what t
 
 ### [FreshBooks](https://selfhostedalternatives.org/alternatives/freshbooks/?ref=github)
 
-- [Bigcapital](https://selfhostedalternatives.org/tool/bigcapital/?ref=github): Bigcapital is accounting and inventory software for small and medium businesses, with invoices, bills, expenses, and financial reports. Free, with paid business features (open-core). License name: AGPL-3.0 (Open Source edition). [Source](https://github.com/bigcapitalhq/bigcapital)
+- [Bigcapital](https://selfhostedalternatives.org/tool/bigcapital/?ref=github): Bigcapital is accounting and inventory software for small and medium businesses, with invoices, bills, expenses, and financial reports. Free, with paid business features (open-core). License name: AGPL-3.0. [Source](https://github.com/bigcapitalhq/bigcapital)
 - [Dolibarr](https://selfhostedalternatives.org/tool/dolibarr/?ref=github): Dolibarr is an ERP and CRM for contacts, invoices, orders, and suppliers, packaged for a company that wants those records on a server it controls. Free to use and change. License name: GPL-3.0. [Source](https://github.com/Dolibarr/dolibarr)
 - [Freshbos](https://selfhostedalternatives.org/tool/freshbos/?ref=github): Freshbos is invoicing and accounting for freelancers and small businesses. It runs on your own Cloudflare account, using Workers, a Durable Object, and R2. Free to use and change. License name: MIT. [Source](https://github.com/wesbos/freshbos)
 
@@ -630,15 +640,15 @@ This list is grouped by the hosted product named in the directory, not by what t
 
 ### [Precoro](https://selfhostedalternatives.org/alternatives/precoro/?ref=github)
 
-- [HexProcure](https://selfhostedalternatives.org/tool/hexprocure/?ref=github): HexProcure is open-core procure-to-pay software for purchase requests, approvals, purchase orders, goods receipt, and invoice matching. Open-core. The core is Apache-2.0. The ee/ folder is under a commercial license. License name: Apache-2.0 core; ee/ HexProcure Commercial Licence. [Source](https://github.com/maticijus/HexProcure)
+- [HexProcure](https://selfhostedalternatives.org/tool/hexprocure/?ref=github): HexProcure is open-core procure-to-pay software for purchase requests, approvals, purchase orders, goods receipt, and invoice matching. Open-core. The core is Apache-2.0. The ee/ folder is under a commercial license. License name: Apache-2.0. [Source](https://github.com/maticijus/HexProcure)
 
 ### [Procurify](https://selfhostedalternatives.org/alternatives/procurify/?ref=github)
 
-- [HexProcure](https://selfhostedalternatives.org/tool/hexprocure/?ref=github): HexProcure is open-core procure-to-pay software for purchase requests, approvals, purchase orders, goods receipt, and invoice matching. Open-core. The core is Apache-2.0. The ee/ folder is under a commercial license. License name: Apache-2.0 core; ee/ HexProcure Commercial Licence. [Source](https://github.com/maticijus/HexProcure)
+- [HexProcure](https://selfhostedalternatives.org/tool/hexprocure/?ref=github): HexProcure is open-core procure-to-pay software for purchase requests, approvals, purchase orders, goods receipt, and invoice matching. Open-core. The core is Apache-2.0. The ee/ folder is under a commercial license. License name: Apache-2.0. [Source](https://github.com/maticijus/HexProcure)
 
 ### [QuickBooks](https://selfhostedalternatives.org/alternatives/quickbooks/?ref=github)
 
-- [Bigcapital](https://selfhostedalternatives.org/tool/bigcapital/?ref=github): Bigcapital is accounting and inventory software for small and medium businesses, with invoices, bills, expenses, and financial reports. Free, with paid business features (open-core). License name: AGPL-3.0 (Open Source edition). [Source](https://github.com/bigcapitalhq/bigcapital)
+- [Bigcapital](https://selfhostedalternatives.org/tool/bigcapital/?ref=github): Bigcapital is accounting and inventory software for small and medium businesses, with invoices, bills, expenses, and financial reports. Free, with paid business features (open-core). License name: AGPL-3.0. [Source](https://github.com/bigcapitalhq/bigcapital)
 - [Dolibarr](https://selfhostedalternatives.org/tool/dolibarr/?ref=github): Dolibarr is an ERP and CRM for contacts, invoices, orders, and suppliers, packaged for a company that wants those records on a server it controls. Free to use and change. License name: GPL-3.0. [Source](https://github.com/Dolibarr/dolibarr)
 
 ### [Toggl](https://selfhostedalternatives.org/alternatives/toggl/?ref=github)
@@ -647,7 +657,7 @@ This list is grouped by the hosted product named in the directory, not by what t
 
 ### [Xero](https://selfhostedalternatives.org/alternatives/xero/?ref=github)
 
-- [Bigcapital](https://selfhostedalternatives.org/tool/bigcapital/?ref=github): Bigcapital is accounting and inventory software for small and medium businesses, with invoices, bills, expenses, and financial reports. Free, with paid business features (open-core). License name: AGPL-3.0 (Open Source edition). [Source](https://github.com/bigcapitalhq/bigcapital)
+- [Bigcapital](https://selfhostedalternatives.org/tool/bigcapital/?ref=github): Bigcapital is accounting and inventory software for small and medium businesses, with invoices, bills, expenses, and financial reports. Free, with paid business features (open-core). License name: AGPL-3.0. [Source](https://github.com/bigcapitalhq/bigcapital)
 - [Dolibarr](https://selfhostedalternatives.org/tool/dolibarr/?ref=github): Dolibarr is an ERP and CRM for contacts, invoices, orders, and suppliers, packaged for a company that wants those records on a server it controls. Free to use and change. License name: GPL-3.0. [Source](https://github.com/Dolibarr/dolibarr)
 
 ## Customer Support
@@ -745,4 +755,4 @@ This list is grouped by the hosted product named in the directory, not by what t
 
 Suggest a tool on the site: [selfhostedalternatives.org/submit/](https://selfhostedalternatives.org/submit/?ref=github). This README is generated from the directory data, so edits belong in that data, not in this file.
 
-Generated from the site's data for 139 tools and 109 hosted products. Do not edit this file by hand.
+Generated from the site's data for 139 tools and 110 hosted products. Do not edit this file by hand.
